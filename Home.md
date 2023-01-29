@@ -7,27 +7,27 @@
 ## Table of Contents
 * Artificial Intelligence (AI)
   * Machine Learning (ML)
-    * [Supervised Learning](#Supervised-Learning) :label:
-      * [Classification](#Classification) :cat: :dog:
-      * [Regression](#Classification) :chart_with_upwards_trend:
-    * [Semi-supervised Learning](#Semi-supervised-Learning)
-    * [Unsupervised Learning](#Unsupervised-Learning) :person_with_probing_cane:
-      * [Clustering](#Clustering)
-      * [Dimensionality Reduction](#Dimensionality-Reduction)
-    * [Self-supervised Learning](#Self-supervised-Learning)
-      * [Text Generation](#Text-Generation)
-    * [Reinforcement Learning](#Reinforcement-Learning) :robot:
-      * [Policy-based](#Policy-based) :muscle:
-        * [Policy gradient](#Policy-gradient)
+    * [Supervised Learning](Supervised-Learning) :label:
+      * [Classification](Supervised-Learning#Classification) :cat: :dog:
+      * [Regression](Supervised-Learning#Regression) :chart_with_upwards_trend:
+    * [Semi-supervised Learning](Semi-supervised-Learning)
+    * [Unsupervised Learning](Unsupervised-Learning) :person_with_probing_cane:
+      * [Clustering](Unsupervised-Learning#Clustering)
+      * [Dimensionality Reduction](Unsupervised-Learning#Dimensionality-Reduction)
+    * [Self-supervised Learning](Self-supervised-Learning)
+      * [Text Generation](Self-supervised-Learning#Text-Generation)
+    * [Reinforcement Learning](Reinforcement-Learning) :robot:
+      * [Policy-based](Reinforcement-Learning#Policy-based) :muscle:
+        * [Policy gradient](Reinforcement-Learning#Policy-gradient)
   * Natural Language Processing (NLP)
-    * Decoding Strategies
-      * [Greedy Search](Greedy Search)
-      * [Beam Search](Greedy Search)
-    * [Prompt Engineering](#Prompt-Engineering) :speech_balloon:
-      * [Discrete Prompt]("Discrete-Prompt)
-      * [Continuous Prompt](Continuous-Prompt)
-      * [Hybrid Prompt](Hybrid-Prompt)
-    * [Evaluation](#Evaluation)
+    * [Decoding Strategies](Decoding-Strategies)
+      * [Greedy Search](Decoding-Strategies#Greedy-Search)
+      * [Beam Search](Decoding-Strategies#Beam-Search)
+    * [Prompt Engineering](Prompt-Engineering) :speech_balloon:
+      * [Discrete Prompt](Prompt-Engineering#Discrete-Prompt)
+      * [Continuous Prompt](Prompt-Engineering#Continuous-Prompt)
+      * [Hybrid Prompt](Prompt-Engineering#Hybrid-Prompt)
+    * [Evaluation](Evaluation)
 
 ## Template
 
