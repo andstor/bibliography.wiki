@@ -16,8 +16,6 @@
       * [Dimensionality Reduction](#Dimensionality-Reduction)
     * [Self-supervised Learning](#Self-supervised-Learning)
       * [Text Generation](#Text-Generation)
-      * [Decoding](#Decoding)
-      * [Evaluation](#Evaluation)
     * [Reinforcement Learning](#Reinforcement-Learning) :robot:
       * [Policy-based](#Policy-based) :muscle:
         * [Policy gradient](#Policy-gradient)
@@ -29,7 +27,7 @@
       * [Discrete Prompt]("Discrete-Prompt)
       * [Continuous Prompt](Continuous-Prompt)
       * [Hybrid Prompt](Hybrid-Prompt)
-
+    * [Evaluation](#Evaluation)
 
 ## Template
 
