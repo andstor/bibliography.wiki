@@ -32,9 +32,9 @@
 ## Template
 
 ```markdown
-# Todo 1 :dart:
+# Title :dart:
 
-## Todo 1
+## Heading
 * (book) [Title](https://todo.html), Surname F. (yyyy).
 * **`name`** [Title](http://www.todo.pdf), Surname1 F1. Surname1 F2. (yyyy).
 * [Title](http://todo.pdf), Surname1 F1. et al. (yyyy). [:film_strip:](https://www.youtube.com) [:octocat:](https://github.com/)
