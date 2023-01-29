@@ -1,6 +1,6 @@
 # Reinforcement Learning :robot:
 
-* [Reinforcement learning: A survey](https://www.jair.org/index.php/jair/article/view/10166/24110), Kaelbling L. et al. (1996).
+* (survey) [Reinforcement learning: A survey](https://www.jair.org/index.php/jair/article/view/10166/24110), Kaelbling L. et al. (1996).
 
 ## Policy-based :muscle:
 
