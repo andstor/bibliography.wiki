@@ -1,6 +1,6 @@
 ---
-layout: test
-title: Test
+foo: bar
 ---
 
 # Test page
+asda
